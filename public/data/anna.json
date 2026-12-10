@@ -205,6 +205,31 @@
       "en": "helicopter",
       "uk": "вертоліт",
       "isNew": true
+    },
+    {
+      "en": "that's good",
+      "uk": "Це добре",
+      "isNew": true
+    },
+    {
+      "en": "that's not good",
+      "uk": "Це не добре",
+      "isNew": true
+    },
+    {
+      "en": "crayon",
+      "uk": "восковий олівець",
+      "isNew": true
+    },
+    {
+      "en": "laptop",
+      "uk": "ноутбук",
+      "isNew": true
+    },
+    {
+      "en": "make",
+      "uk": "робити",
+      "isNew": true
     }
   ],
   "theme": "pink"
