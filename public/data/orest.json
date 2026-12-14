@@ -80,6 +80,31 @@
       "en": "desk",
       "uk": "парта",
       "isNew": true
+    },
+    {
+      "en": "in",
+      "uk": "в (чомусь)",
+      "isNew": true
+    },
+    {
+      "en": "on",
+      "uk": "на (чомусь)",
+      "isNew": true
+    },
+    {
+      "en": "under",
+      "uk": "під (чимось)",
+      "isNew": true
+    },
+    {
+      "en": "next to",
+      "uk": "біля (чогось)",
+      "isNew": true
+    },
+    {
+      "en": "grey",
+      "uk": "сірий",
+      "isNew": true
     }
   ]
 }
