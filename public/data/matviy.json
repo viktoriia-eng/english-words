@@ -233,6 +233,96 @@
       "en": "Nice to meet you",
       "uk": "Приємно познайомитися",
       "isNew": true
+    },
+    {
+      "en": "crayon",
+      "uk": "восковий олівець",
+      "isNew": true
+    },
+    {
+      "en": "laptop",
+      "uk": "ноутбук",
+      "isNew": true
+    },
+    {
+      "en": "grey",
+      "uk": "сірий",
+      "isNew": true
+    },
+    {
+      "en": "make",
+      "uk": "робити",
+      "isNew": true
+    },
+    {
+      "en": "tummy",
+      "uk": "Живіт",
+      "isNew": true
+    },
+    {
+      "en": "foot",
+      "uk": "стопа",
+      "isNew": true
+    },
+    {
+      "en": "feet",
+      "uk": "ступні",
+      "isNew": true
+    },
+    {
+      "en": "arm",
+      "uk": "рука",
+      "isNew": true
+    },
+    {
+      "en": "hand",
+      "uk": "рука ( від зап'ястя до пальців)",
+      "isNew": true
+    },
+    {
+      "en": "tooth",
+      "uk": "зуб",
+      "isNew": true
+    },
+    {
+      "en": "teeth",
+      "uk": "зуби",
+      "isNew": true
+    },
+    {
+      "en": "short hair",
+      "uk": "коротке волосся",
+      "isNew": true
+    },
+    {
+      "en": "long hair",
+      "uk": "довге волосся",
+      "isNew": true
+    },
+    {
+      "en": "straight hair",
+      "uk": "пряме волосся",
+      "isNew": true
+    },
+    {
+      "en": "curly hair",
+      "uk": "кучеряве волосся",
+      "isNew": true
+    },
+    {
+      "en": "dark hair",
+      "uk": "темне волосся",
+      "isNew": true
+    },
+    {
+      "en": "toes",
+      "uk": "Пальці (на нозі)",
+      "isNew": true
+    },
+    {
+      "en": "fingers",
+      "uk": "пальці (на руках)",
+      "isNew": true
     }
   ]
 }
