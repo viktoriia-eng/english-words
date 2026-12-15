@@ -323,6 +323,16 @@
       "en": "fingers",
       "uk": "пальці (на руках)",
       "isNew": true
+    },
+    {
+      "en": "mouth",
+      "uk": "рот",
+      "isNew": true
+    },
+    {
+      "en": "nose",
+      "uk": "ніс",
+      "isNew": true
     }
   ]
 }
