@@ -183,53 +183,43 @@
     },
     {
       "en": "triangle",
-      "uk": "трикутник",
-      "isNew": true
+      "uk": "трикутник"
     },
     {
       "en": "square",
-      "uk": "квадрат",
-      "isNew": true
+      "uk": "квадрат"
     },
     {
       "en": "rectangle",
-      "uk": "Прямокутник",
-      "isNew": true
+      "uk": "Прямокутник"
     },
     {
       "en": "circle",
-      "uk": "коло",
-      "isNew": true
+      "uk": "коло"
     },
     {
       "en": "helicopter",
-      "uk": "вертоліт",
-      "isNew": true
+      "uk": "вертоліт"
     },
     {
       "en": "that's good",
-      "uk": "Це добре",
-      "isNew": true
+      "uk": "Це добре"
     },
     {
       "en": "that's not good",
-      "uk": "Це не добре",
-      "isNew": true
+      "uk": "Це не добре"
     },
     {
       "en": "crayon",
-      "uk": "восковий олівець",
-      "isNew": true
+      "uk": "восковий олівець"
     },
     {
       "en": "laptop",
-      "uk": "ноутбук",
-      "isNew": true
+      "uk": "ноутбук"
     },
     {
       "en": "make",
-      "uk": "робити",
-      "isNew": true
+      "uk": "робити"
     },
     {
       "en": "eyes",
@@ -248,43 +238,53 @@
     },
     {
       "en": "tummy",
-      "uk": "Живіт"
+      "uk": "Живіт",
+      "isNew": true
     },
     {
       "en": "foot",
-      "uk": "стопа"
+      "uk": "стопа",
+      "isNew": true
     },
     {
       "en": "feet",
-      "uk": "ступні"
+      "uk": "ступні",
+      "isNew": true
     },
     {
       "en": "arm",
-      "uk": "рука (від плеча до зап'ястя)"
+      "uk": "рука (від плеча до зап'ястя)",
+      "isNew": true
     },
     {
       "en": "hand",
-      "uk": "рука ( від запʼястя до пальців)"
+      "uk": "рука ( від запʼястя до пальців)",
+      "isNew": true
     },
     {
       "en": "tooth",
-      "uk": "зуб"
+      "uk": "зуб",
+      "isNew": true
     },
     {
       "en": "Teeth",
-      "uk": "Зуби"
+      "uk": "Зуби",
+      "isNew": true
     },
     {
       "en": "hair",
-      "uk": "волосся"
+      "uk": "волосся",
+      "isNew": true
     },
     {
       "en": "mouth",
-      "uk": "рот"
+      "uk": "рот",
+      "isNew": true
     },
     {
       "en": "nose",
-      "uk": "ніс"
+      "uk": "ніс",
+      "isNew": true
     }
   ],
   "theme": "pink"
