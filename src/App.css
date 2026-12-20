@@ -433,7 +433,7 @@ h1, h2, h3, h4, p {
 .topbar {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  grid-template-areas: "name center brand";
+  grid-template-areas: "name trainer brand";
   align-items: center;
   gap: 12px;
   margin-top: 8px;
@@ -457,7 +457,7 @@ h1, h2, h3, h4, p {
 }
 
 .topbar__center {
-  grid-area: center;
+  grid-area: trainer;
 }
 
 .topbar__brand {
@@ -504,7 +504,7 @@ h1, h2, h3, h4, p {
     grid-template-columns: 1fr auto;
     grid-template-areas:
       "name brand"
-      "center center";
+      "trainer trainer";
   }
 
   .topbar__center {
