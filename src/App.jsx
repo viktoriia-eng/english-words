@@ -243,7 +243,7 @@ function Quiz({ word, all, onNext }) {
     const pick = (i) => {
         if (picked !== null) return;
         setPicked(i);
-        setTimeout(() => onNext(options[i] === word.uk), 900);
+        setTimeout(() => onNext(options[i] === word.uk, options[i]), 900);
     };
 
     return (
@@ -364,9 +364,10 @@ function Picture({ word, pictures, onNext }) {
     );
 }
 
-function Trainer({ session, allWords, onLearned, onClose }) {
+function Trainer({ session, allWords, onClose }) {
     const [i, setI] = useState(0);
     const [score, setScore] = useState(0);
+    const [results, setResults] = useState([]); // підсумок відповідей (для вікторини)
     const { game, queue } = session;
 
     if (i >= queue.length) {
@@ -376,18 +377,30 @@ function Trainer({ session, allWords, onLearned, onClose }) {
                 <h2>Супер!</h2>
                 <p className="muted">Ти чудово впорався з тренуванням!</p>
                 <p className="result">Результат: {score} з {queue.length} слів</p>
+                {game === "quiz" && results.length > 0 && (
+                    <div className="quiz-review">
+                        {results.map((r, idx) => (
+                            <div key={idx} className={"quiz-review__row " + (r.ok ? "quiz-review__row--ok" : "quiz-review__row--bad")}>
+                                <span className="quiz-review__mark">{r.ok ? "✅" : "❌"}</span>
+                                <span className="quiz-review__text">
+                                    <b>{r.en}</b> — {r.ok ? r.uk : <><s>{r.answer}</s> → {r.uk}</>}
+                                </span>
+                            </div>
+                        ))}
+                    </div>
+                )}
                 <button className="btn" onClick={onClose}>Продовжити 🚀</button>
             </section>
         );
     }
 
     const word = queue[i];
-    const next = (ok) => {
-        if (ok) {
-            setScore((s) => s + 1);
-            // слова з картинок не з словничка — вивченими їх не позначаємо
-            if (game !== "picture") onLearned(word.en);
+    const next = (ok, answer) => {
+        if (game === "quiz") {
+            setResults((r) => [...r, { en: word.en, uk: word.uk, ok, answer }]);
         }
+        // слова вивченими автоматично не позначаються — лише вручну галочкою у списку
+        if (ok) setScore((s) => s + 1);
         setI((n) => n + 1);
     };
 
@@ -585,7 +598,6 @@ function Student() {
                         <Trainer
                             session={session}
                             allWords={words}
-                            onLearned={(en) => mark(en, true)}
                             onClose={() => setSession(null)}
                         />
                     ) : (

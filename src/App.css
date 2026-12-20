@@ -700,3 +700,25 @@ h1, h2, h3, h4, p {
   margin-top: 4px;
   font-size: 13px;
 }
+
+/* ---------- Підсумок вікторини ---------- */
+.quiz-review {
+  margin: 16px 0 4px;
+  text-align: left;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.quiz-review__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+
+.quiz-review__row--ok { background: rgba(34, 181, 115, 0.14); }
+.quiz-review__row--bad { background: rgba(239, 91, 91, 0.14); }
+.quiz-review__mark { flex: none; }
+.quiz-review__text s { opacity: 0.7; }
